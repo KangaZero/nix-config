@@ -240,6 +240,22 @@
         "type": "github"
       }
     },
+    "modern-web-guidance": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795445662,
+        "narHash": "sha256-UfeLMKMpwfOvJgyuyiysQy+ExGnLEJLY1CG/y4uIJHw=",
+        "owner": "GoogleChrome",
+        "repo": "modern-web-guidance",
+        "rev": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "GoogleChrome",
+        "repo": "modern-web-guidance",
+        "type": "github"
+      }
+    },
     "nix-homebrew": {
       "inputs": {
         "brew-src": "brew-src"
@@ -409,6 +425,7 @@
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
         "homebrew-neomouse-tap": "homebrew-neomouse-tap",
+        "modern-web-guidance": "modern-web-guidance",
         "nix-homebrew": "nix-homebrew",
         "nix-wrapper-modules": "nix-wrapper-modules",
         "nixos-wsl": "nixos-wsl",
@@ -417,6 +434,7 @@
         "noctalia-greeter": "noctalia-greeter",
         "nvf": "nvf",
         "odysseus-nix": "odysseus-nix",
+        "vercel-agent-skills": "vercel-agent-skills",
         "zjstatus": "zjstatus"
       }
     },
@@ -489,6 +507,22 @@
       "original": {
         "owner": "numtide",
         "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "vercel-agent-skills": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795202386,
+        "narHash": "sha256-gGacyJJnu1wf2y1CKGVjIyVbTOBnkly2ouYQSbgPb0E=",
+        "owner": "vercel-labs",
+        "repo": "agent-skills",
+        "rev": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vercel-labs",
+        "repo": "agent-skills",
         "type": "github"
       }
     },

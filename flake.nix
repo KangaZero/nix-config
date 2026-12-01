@@ -81,6 +81,19 @@
       url = "github:KangaZero/homebrew-neomouse";
       flake = false;
     };
+
+    # Claude Code skills, vendored as personal skills (marketplace plugins are blocked by org policy).
+    # Pinned via flake.lock — bump deliberately with `nix flake update modern-web-guidance`.
+    modern-web-guidance = {
+      url = "github:GoogleChrome/modern-web-guidance";
+      flake = false;
+    };
+    # Vercel's React/Next.js agent skills (MIT per each SKILL.md; the repo has no root LICENSE).
+    # Bump with `nix flake update vercel-agent-skills`.
+    vercel-agent-skills = {
+      url = "github:vercel-labs/agent-skills";
+      flake = false;
+    };
   };
 
   outputs =
