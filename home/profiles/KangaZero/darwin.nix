@@ -28,7 +28,7 @@
     ../../modules/darwin/shell.nix
     ../../modules/common/oh-my-posh.nix
     ../../modules/darwin/discord.nix
-    ../../modules/common/zellij.nix
+    ../../modules/common/zellij
     ../../modules/common/zoxide.nix
     ../../modules/common/lazygit.nix
   ];

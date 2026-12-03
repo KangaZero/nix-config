@@ -24,7 +24,7 @@
     ../../modules/common/shell/zsh-core.nix
     ../../modules/common/slop/claude-code.nix
     ../../modules/common/oh-my-posh.nix
-    ../../modules/common/zellij.nix
+    ../../modules/common/zellij
     ../../modules/common/zoxide.nix
     ../../modules/common/lazygit.nix
     # ../../modules/linux/ollama.nix

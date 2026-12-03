@@ -11,6 +11,7 @@
   bgTerminal = "#222436"; # kitty terminal background (slightly lighter)
   bgDark = "#212337"; # darker panels / sidebar
   bgHighlight = "#2d3f76"; # selection / current-line
+  surface = "#2f334d"; # raised chips / pills / inactive tabs (kitty, zellij)
   border = "#589ed7"; # widget borders
 
   # ── text ─────────────────────────────────────────────────────────────────
@@ -35,4 +36,7 @@
   # ── syntax extras ────────────────────────────────────────────────────────
   operator = "#89ddff"; # operators / delimiters
   invalid = "#ff5c57"; # invalid / illegal tokens
+
+  # ── on-accent text ───────────────────────────────────────────────────────
+  ink = "#000000"; # text on purple/violet fills — only value ≥4.5:1 on violet (bg 3.8, white 4.2)
 }
