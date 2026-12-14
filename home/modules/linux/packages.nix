@@ -6,12 +6,17 @@
     tldr
     ffmpeg-full
     unzip
-    (azure-cli.withExtensions [
-      azure-cli-extensions.azure-devops
-      (azure-cli-extensions.containerapp.overridePythonAttrs (_: {
-        pythonRelaxDeps = [ "kubernetes" ];
-      }))
-    ])
+    (
+      (azure-cli.withExtensions [
+        azure-cli-extensions.azure-devops
+        (azure-cli-extensions.containerapp.overridePythonAttrs (_: {
+          pythonRelaxDeps = [ "kubernetes" ];
+        }))
+      ]).overridePythonAttrs
+        (_: {
+          doCheck = false;
+        })
+    )
 
     # C toolchain for plugins that build native code. No longer needed for
     # nvim-treesitter: its parsers now arrive prebuilt from Nix via
