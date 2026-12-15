@@ -147,9 +147,9 @@ vim.api.nvim_create_autocmd("BufWritePre", {
 vim.api.nvim_create_autocmd({ "BufLeave" }, {
 	callback = function()
 		if vim.bo.modified and vim.bo.buftype == "" then
-			-- save file by default
+			-- Save by default. The :w fires BufWritePre (nested = true below), which
+			-- formats with conform first: no separate format call here.
 			vim.cmd("silent! w")
-			vim.lsp.buf.format()
 		end
 		-- get full path of current file
 		local file = vim.fn.expand("%:p")

@@ -244,9 +244,10 @@ vim.keymap.set("n", "<leader>bb", "<cmd>e #<cr>", { desc = "Switch to Other Buff
 
 -- LSP Specific
 if vim.fn.has("nvim-0.12") == 1 then
+	-- Same path as format-on-save: conform, LSP only as its fallback.
 	vim.keymap.set({ "n", "v" }, "<leader>fF", function()
-		vim.lsp.buf.format()
-	end, { desc = "LSP Format" })
+		require("conform").format()
+	end, { desc = "Format" })
 end
 -- nvim-treesitter-textobjects keymaps
 

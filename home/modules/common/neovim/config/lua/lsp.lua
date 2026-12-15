@@ -258,6 +258,14 @@ vim.lsp.config("eslint", {
 	},
 })
 
+-- CSS: cssls keeps completion, hover and diagnostics, but its formatter (VS
+-- Code's) ignores biome.json and indents with the editor's tab setting. The
+-- server only offers formatting when init_options.provideFormatter is true
+-- (lspconfig's default), so switch that off and let conform run biome.
+vim.lsp.config("cssls", {
+	init_options = { provideFormatter = false },
+})
+
 --INFO: official config schema
 -- https://github.com/nix-community/nixd/blob/main/nixd/docs/configuration.md
 --
