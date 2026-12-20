@@ -60,10 +60,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    odysseus-nix = {
-      url = "github:KangaZero/odysseus-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # odysseus-nix = {
+    #   url = "github:KangaZero/odysseus-nix";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
 
     homebrew-core = {
       url = "github:homebrew/homebrew-core";
@@ -77,10 +77,10 @@
       url = "github:BarutSRB/homebrew-tap";
       flake = false;
     };
-    homebrew-neomouse-tap = {
-      url = "github:KangaZero/homebrew-neomouse";
-      flake = false;
-    };
+    # homebrew-neomouse-tap = {
+    #   url = "github:KangaZero/homebrew-neomouse";
+    #   flake = false;
+    # };
 
     # Claude Code skills, vendored as personal skills (marketplace plugins are blocked by org policy).
     # Pinned via flake.lock — bump deliberately with `nix flake update modern-web-guidance`.

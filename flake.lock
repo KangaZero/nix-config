@@ -103,7 +103,7 @@
     },
     "flake-utils": {
       "inputs": {
-        "systems": "systems_2"
+        "systems": "systems"
       },
       "locked": {
         "lastModified": 1731533236,
@@ -206,22 +206,6 @@
       "original": {
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "type": "github"
-      }
-    },
-    "homebrew-neomouse-tap": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1778508500,
-        "narHash": "sha256-bkizKiyXitwl0FlkG6V7z2JhLOj3piLFlAjMCU9wfak=",
-        "owner": "KangaZero",
-        "repo": "homebrew-neomouse",
-        "rev": "55f51f0922605d58668dad3b314f1116c92022e5",
-        "type": "github"
-      },
-      "original": {
-        "owner": "KangaZero",
-        "repo": "homebrew-neomouse",
         "type": "github"
       }
     },
@@ -394,28 +378,6 @@
         "type": "github"
       }
     },
-    "odysseus-nix": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "systems": "systems",
-        "treefmt-nix": "treefmt-nix"
-      },
-      "locked": {
-        "lastModified": 1787144538,
-        "narHash": "sha256-8oBeJu9IhB4d5rBF06XtS5/ezOpaDKZzgniU7Lg+Cpw=",
-        "owner": "KangaZero",
-        "repo": "odysseus-nix",
-        "rev": "673bff2fbfeaeaee3ca61377547e9cb8d3e21fe1",
-        "type": "github"
-      },
-      "original": {
-        "owner": "KangaZero",
-        "repo": "odysseus-nix",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
         "darwin": "darwin",
@@ -424,7 +386,6 @@
         "homebrew-barutsrb-tap": "homebrew-barutsrb-tap",
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
-        "homebrew-neomouse-tap": "homebrew-neomouse-tap",
         "modern-web-guidance": "modern-web-guidance",
         "nix-homebrew": "nix-homebrew",
         "nix-wrapper-modules": "nix-wrapper-modules",
@@ -433,7 +394,6 @@
         "noctalia": "noctalia",
         "noctalia-greeter": "noctalia-greeter",
         "nvf": "nvf",
-        "odysseus-nix": "odysseus-nix",
         "vercel-agent-skills": "vercel-agent-skills",
         "zjstatus": "zjstatus"
       }
@@ -471,42 +431,6 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
-        "type": "github"
-      }
-    },
-    "systems_2": {
-      "locked": {
-        "lastModified": 1681028828,
-        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
-        "owner": "nix-systems",
-        "repo": "default",
-        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-systems",
-        "repo": "default",
-        "type": "github"
-      }
-    },
-    "treefmt-nix": {
-      "inputs": {
-        "nixpkgs": [
-          "odysseus-nix",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1786901030,
-        "narHash": "sha256-WSFCsDSE5ffgD2MqzkM2CYjeFiKhRF/dJUN8uedb6YE=",
-        "owner": "numtide",
-        "repo": "treefmt-nix",
-        "rev": "27b3b12a8e6375f28ebe122f07d230ca5459bbfa",
-        "type": "github"
-      },
-      "original": {
-        "owner": "numtide",
-        "repo": "treefmt-nix",
         "type": "github"
       }
     },

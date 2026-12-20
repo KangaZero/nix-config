@@ -17,12 +17,12 @@
       "homebrew/core" = inputs.homebrew-core;
       "homebrew/cask" = inputs.homebrew-cask;
       "BarutSRB/tap" = inputs.homebrew-barutsrb-tap;
-      "KangaZero/neomouse" = inputs.homebrew-neomouse-tap;
+      # "KangaZero/neomouse" = inputs.homebrew-neomouse-tap;
     };
     mutableTaps = false;
     trust.taps = [
       "BarutSRB/tap"
-      "KangaZero/neomouse"
+      # "KangaZero/neomouse"
     ];
   };
 
@@ -46,7 +46,7 @@
       "omniwm"
     ];
     brews = [
-      "neomouse"
+      # "neomouse"
     ];
   };
 }
